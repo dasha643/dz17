@@ -1,0 +1,5 @@
+fastapi
+sqlalchemy
+pydantic[email]
+pytest
+httpx
