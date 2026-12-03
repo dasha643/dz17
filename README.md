@@ -1,6 +1,6 @@
 # Python Testing Homework
 
-Робота демонструє навички написання Unit, Integration та API тестів, використання (Mocking) та підходу TDD.
+Робота демонструє навички написання Unit, Integration та API тестів, використання Mocking та підходу TDD.
 
 ## Структура проєкту
 
